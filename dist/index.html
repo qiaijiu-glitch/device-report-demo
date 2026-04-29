@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>设备端报告 - 身体成分 Demo</title>
+    <script type="module" crossorigin src="/assets/index-CUyvNKZe.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BnybrEwP.css">
+  </head>
+  <body>
+    <div class="viewport-stage">
+    <main class="phone-shell" aria-label="设备端报告 Demo">
+      <div class="app-chrome">
+        <header class="status-bar" aria-hidden="true">
+          <span>18:32</span>
+          <span class="status-icons">
+            <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M39%209.5C22.7076%209.5%209.5%2022.7076%209.5%2039H12.5C12.5%2024.3645%2024.3645%2012.5%2039%2012.5V9.5ZM39%2017.5056C27.2469%2017.7677%2017.7677%2027.2469%2017.5056%2039H20.5065C20.7673%2028.9038%2028.9038%2020.7673%2039%2020.5065V17.5056ZM39%2025.5C31.5442%2025.5%2025.5%2031.5442%2025.5%2039H28.5C28.5%2033.201%2033.201%2028.5%2039%2028.5V25.5ZM39%2033.0189C35.8088%2033.2617%2033.2617%2035.8088%2033.0189%2039H39V33.0189Z'%20fill='white'/%3e%3cmask%20id='mask0_576_1719'%20style='mask-type:luminance'%20maskUnits='userSpaceOnUse'%20x='9'%20y='9'%20width='30'%20height='30'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M39%209.5C22.7076%209.5%209.5%2022.7076%209.5%2039H12.5C12.5%2024.3645%2024.3645%2012.5%2039%2012.5V9.5ZM39%2017.5056C27.2469%2017.7677%2017.7677%2027.2469%2017.5056%2039H20.5065C20.7673%2028.9038%2028.9038%2020.7673%2039%2020.5065V17.5056ZM39%2025.5C31.5442%2025.5%2025.5%2031.5442%2025.5%2039H28.5C28.5%2033.201%2033.201%2028.5%2039%2028.5V25.5ZM39%2033.0189C35.8088%2033.2617%2033.2617%2035.8088%2033.0189%2039H39V33.0189Z'%20fill='white'/%3e%3c/mask%3e%3cg%20mask='url(%23mask0_576_1719)'%3e%3c/g%3e%3c/svg%3e" alt="" />
+            <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M38.2439%209L8%2039H29V35.9962H15.2963L15.2974%2035.9952L20.7402%2030.5895L25.4091%2025.9524C26.9087%2024.4631%2028.4398%2022.9487%2030.0024%2021.4093C30.709%2020.7131%2031.4517%2019.9799%2032.2305%2019.2096C32.2307%2019.2094%2032.2309%2019.2092%2032.2311%2019.209L35.2185%2016.2476C35.2188%2016.2472%2035.2192%2016.2469%2035.2195%2016.2466V21H38.2439V9Z'%20fill='white'/%3e%3cpath%20d='M34%2030H35V24H38V30H39V24H42V33H38V39H35V33H31V24H34V30Z'%20fill='white'/%3e%3c/svg%3e" alt="" />
+            <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M13.4229%208C13.4229%2012.3999%2017.2565%2015.9838%2021.9629%2016H26.3105C28.5355%2016%2029.6821%2017.1524%2030.3496%2017.7764L38%2024.9443L35.5869%2027.2002L28.8262%2020.8799V40H25.4033V30.4004H21.9805V40H18.5576V18.7363C13.6114%2017.3443%2010%2013.056%2010%208H13.4229ZM24%208C25.7843%208%2027.2305%209.43288%2027.2305%2011.2002C27.2304%2012.9674%2025.7842%2014.4004%2024%2014.4004C22.2158%2014.4004%2020.7696%2012.9674%2020.7695%2011.2002C20.7695%209.43288%2022.2157%208%2024%208Z'%20fill='white'/%3e%3cmask%20id='mask0_576_1711'%20style='mask-type:luminance'%20maskUnits='userSpaceOnUse'%20x='10'%20y='8'%20width='28'%20height='32'%3e%3cpath%20d='M13.4229%208C13.4229%2012.3999%2017.2565%2015.9838%2021.9629%2016H26.3105C28.5355%2016%2029.6821%2017.1524%2030.3496%2017.7764L38%2024.9443L35.5869%2027.2002L28.8262%2020.8799V40H25.4033V30.4004H21.9805V40H18.5576V18.7363C13.6114%2017.3443%2010%2013.056%2010%208H13.4229ZM24%208C25.7843%208%2027.2305%209.43288%2027.2305%2011.2002C27.2304%2012.9674%2025.7842%2014.4004%2024%2014.4004C22.2158%2014.4004%2020.7696%2012.9674%2020.7695%2011.2002C20.7695%209.43288%2022.2157%208%2024%208Z'%20fill='white'/%3e%3c/mask%3e%3cg%20mask='url(%23mask0_576_1711)'%3e%3c/g%3e%3c/svg%3e" alt="" />
+            <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M15%2034.5H10.5C9.67157%2034.5%209%2033.8284%209%2033V18C9%2017.1716%209.67157%2016.5%2010.5%2016.5H15V10.5C15%209.67157%2015.6716%209%2016.5%209H31.5C32.3284%209%2033%209.67157%2033%2010.5V16.5H37.5C38.3284%2016.5%2039%2017.1716%2039%2018V33C39%2033.8284%2038.3284%2034.5%2037.5%2034.5H33V37.5C33%2038.3284%2032.3284%2039%2031.5%2039H16.5C15.6716%2039%2015%2038.3284%2015%2037.5V34.5ZM15%2031.5V30C15%2029.1716%2015.6716%2028.5%2016.5%2028.5H31.5C32.3284%2028.5%2033%2029.1716%2033%2030V31.5H36V19.5H12V31.5H15ZM18%2016.5V12H30V16.5H18ZM18%2031.5V36H30V31.5H18ZM18%2021H13.5V24H18V21Z'%20fill='white'/%3e%3ccircle%20cx='42'%20cy='33'%20r='6'%20fill='%232EB12F'/%3e%3c/svg%3e" alt="" />
+          </span>
+        </header>
+
+        <section class="app-screen">
+          <div class="top-row">
+            <button class="back-btn" type="button" aria-label="返回">
+              <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M15.656%2021.9994H40V25.9994H15.656L26.384%2036.7274L23.556%2039.5554L8%2023.9994L23.556%208.44336L26.384%2011.2714L15.656%2021.9994Z'%20fill='%2375A6FC'/%3e%3c/svg%3e" alt="" />
+              返回
+            </button>
+            <div class="tool-icons">
+              <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M10.7385%2029.484L30.4373%209.78516L38.2155%2017.5633L18.5166%2037.2622L7.00267%2040.998L10.7385%2029.484Z'%20fill='%231D66E6'/%3e%3crect%20x='35.5208'%20y='4.70117'%20width='11'%20height='5.39187'%20transform='rotate(45%2035.5208%204.70117)'%20fill='%231D66E6'/%3e%3c/svg%3e" alt="" />
+              <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M41.3555%2018.7275L23.083%2037H40V40H17.3721L6%2028.627L28.6279%206L41.3555%2018.7275ZM10.2422%2028.6279L18.7275%2037.1123L27.9199%2027.9199L19.4355%2019.4355L10.2422%2028.6279Z'%20fill='%2375A6FC'/%3e%3c/svg%3e" alt="" />
+              <img src="data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M23.9931%209H9V39H24'%20stroke='%2375A6FC'%20stroke-width='4.33333'/%3e%3cpath%20d='M31.5%2031.5L39%2024L31.5%2016.5'%20stroke='%2375A6FC'%20stroke-width='4.33333'/%3e%3cpath%20d='M17.3333%2023.9928H39'%20stroke='%2375A6FC'%20stroke-width='4.33333'/%3e%3c/svg%3e" alt="" />
+              <button class="user-trigger" type="button" data-user-toggle aria-label="查看用户信息">
+                <span class="user-trigger-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="user-popover" data-user-popover hidden>
+            <div class="user-popover-arrow" aria-hidden="true"></div>
+            <div class="user-popover-card">
+              <div class="user-popover-head">
+                <strong>用户信息</strong>
+                <button type="button" data-user-close aria-label="关闭">×</button>
+              </div>
+              <div class="user-popover-list">
+                <div><span class="user-popover-label">ID</span><b>hassie.ratkle@gmail.com</b></div>
+                <div><span class="user-popover-label">性别</span><b>女</b></div>
+                <div><span class="user-popover-label">身高</span><b>168 cm</b></div>
+                <div><span class="user-popover-label">年龄</span><b>26 岁</b></div>
+              </div>
+            </div>
+          </div>
+
+          <nav id="reportTabs" class="tabs" aria-label="报告分类"></nav>
+        </section>
+      </div>
+
+      <section class="app-content">
+        <section class="score-card score-summary-card">
+          <div class="score-ring" aria-label="身体成分 80 分">
+            <svg viewBox="0 0 120 72" role="img">
+              <defs>
+                <linearGradient id="compositionScoreGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#2f6bff"></stop>
+                  <stop offset="100%" stop-color="#a657ff"></stop>
+                </linearGradient>
+              </defs>
+              <path class="ring-bg" pathLength="100" d="M 14 58 A 46 46 0 0 1 106 58"></path>
+              <path class="ring-progress composition-ring-progress" pathLength="100" d="M 14 58 A 46 46 0 0 1 106 58"></path>
+            </svg>
+            <div>
+              <strong data-composition-score-value>80</strong>
+              <span>分</span>
+            </div>
+          </div>
+          <div class="score-copy score-copy-static">
+            <time class="score-datetime" datetime="2025-01-21T15:16">检测时间：2025-01-21 15:16</time>
+            <p class="score-note">*身体成分分数规则已于 {date} 更新!</p>
+          </div>
+        </section>
+
+        <div id="tabContent" class="tab-content" aria-live="polite"></div>
+      </section>
+    </main>
+    </div>
+
+    <div class="modal-layer" id="metricModal" aria-hidden="true">
+      <div class="modal-scrim" data-close-modal></div>
+      <section class="metric-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" data-close-modal aria-label="关闭">×</button>
+        <h2 id="modalTitle"><span class="mini-icon">◒</span><span data-modal-name>体重</span></h2>
+
+        <div class="modal-value">
+          <strong data-modal-value>73.2</strong>
+          <span data-modal-unit>kg</span>
+          <em data-modal-change>↑ 5.8</em>
+        </div>
+        <p class="modal-status" data-modal-status>标准</p>
+
+        <div class="range-block">
+          <div class="range-labels">
+            <span data-low-limit>58</span>
+            <span data-high-limit>85</span>
+          </div>
+          <div class="range-bar">
+            <span class="low"></span>
+            <span class="normal"></span>
+            <span class="high"></span>
+            <i data-modal-pointer></i>
+          </div>
+          <div class="range-names">
+            <span>低标准</span>
+            <span>标准</span>
+            <span>超标准</span>
+          </div>
+        </div>
+
+        <div class="trend-chart" aria-label="历史趋势图">
+          <svg viewBox="0 0 640 250" preserveAspectRatio="none">
+            <line x1="0" y1="55" x2="640" y2="55" />
+            <line x1="0" y1="125" x2="640" y2="125" />
+            <line x1="0" y1="195" x2="640" y2="195" />
+            <path class="area" data-chart-area d=""></path>
+            <path class="line" data-chart-line d=""></path>
+            <g data-chart-points></g>
+          </svg>
+          <div class="trend-dates">
+            <span>05-24<br />2025</span>
+            <span>08-24</span>
+            <span>11-19</span>
+            <span>01-22<br />2026</span>
+            <span>01-24</span>
+            <span>02-21</span>
+          </div>
+        </div>
+
+        <p class="modal-desc" data-modal-desc>
+          体重：这里是体重的解释文案这里是体重的解释文案这里是体重的解释文案。
+        </p>
+
+        <div class="modal-actions">
+          <button type="button" data-prev-card>上一项</button>
+          <button type="button" data-next-card>下一项</button>
+        </div>
+      </section>
+    </div>
+
+  </body>
+</html>
